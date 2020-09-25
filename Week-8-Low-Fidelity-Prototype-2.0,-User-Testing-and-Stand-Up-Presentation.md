@@ -4,6 +4,7 @@
 # User Testing 
 
 # Stand Up Presentation
+<img src="https://imgur.com/Pf2eRwx" alt="drawing" width="400"/>
 ![](https://imgur.com/Pf2eRwx)
 ![](https://imgur.com/ZB2qJ8F)
 ![](https://imgur.com/ryS1NuH)
