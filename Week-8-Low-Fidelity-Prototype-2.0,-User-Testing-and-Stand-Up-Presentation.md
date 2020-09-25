@@ -40,7 +40,7 @@ We conducted user testing for our low fidelity prototype with our users on Wedne
 # Stand Up Presentation
 On Friday, 25th, 12-2pm we had our stand up presentation and had some feedback on how we would conceptualise and build on the medium fidelity prototype.
 
-<img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/><br>
+<img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/><br><br>
 <img src="https://imgur.com/ZB2qJ8F.jpg" alt="drawing" width="400"/>
 
 Our domain is phubbing.
