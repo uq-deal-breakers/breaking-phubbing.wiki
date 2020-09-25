@@ -28,7 +28,7 @@ We started the week by meeting up on Monday, 21st, from 2 to 5pm to create the l
 # User Testing
 We conducted user testing for our low fidelity prototype with our users on Wednesday, 23rd, from 5-6pm to get their inputs and to see whether the prototype needs improvement. So far from the user feedback, they said that they enjoyed this idea and would make use of it with their partners.
 
-<img src="https://imgur.com/F2APdWK.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/F2APdWK.jpg" alt="drawing" width="420"/>
 <img src="https://imgur.com/u7DsKjG.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/OZkXCyn.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/Tz1nvkx.jpg" alt="drawing" width="400"/>
