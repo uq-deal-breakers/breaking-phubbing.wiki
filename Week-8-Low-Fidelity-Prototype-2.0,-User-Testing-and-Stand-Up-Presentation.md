@@ -57,8 +57,8 @@ Phubbing is directly related to the level of comfort between the ‘phubber’ a
 It was suggested that one important contributor was the fear of missing out.<br>
 We then gathered primary data through interviews to gain more insights and to validate our research.
 The interviews confirmed that people usually engage in messaging and social media apps when phubbing and the main trigger of phubbing was notifications that pop up on the phone.<br><br>
-The differences between age groups and what kind of apps they use are, with older users, they spend more time communicating and reading news, while younger users spend more time often on social media and messaging applications.<br>
-The partners do give each other personal time to use their phone, however when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
+The differences between age groups and the types of apps they use are, with older users, they spend more time communicating and reading news, while younger users spend more time often on social media and messaging applications.<br>
+It was also found that partners do give each other personal time to use their phone, however when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
 
 <img src="https://imgur.com/BkrabPJ.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/dLo2z5L.jpg" alt="drawing" width="400"/>
