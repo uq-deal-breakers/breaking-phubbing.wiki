@@ -1,8 +1,12 @@
 # Low Fidelity Prototype 2.0
-<img src=".jpg" alt="drawing" width="400"/>
-<img src=".jpg" alt="drawing" width="400"/>
-<img src=".jpg" alt="drawing" width="400"/>
-<img src=".jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/F2APdWK.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/u7DsKjG.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/OZkXCyn.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/Tz1nvkx.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/FSfyCbw.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/0BXHbX5.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/g6uBSm8.jpg" alt="drawing" width="400"/>
+
 
 
 
