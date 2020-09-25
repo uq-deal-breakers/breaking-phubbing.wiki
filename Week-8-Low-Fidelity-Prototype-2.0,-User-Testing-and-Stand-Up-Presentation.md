@@ -42,6 +42,7 @@ On Friday, 25th, 12-2pm we had our stand up presentation and had some feedback o
 
 <img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/><br><br>
 <img src="https://imgur.com/ZB2qJ8F.jpg" alt="drawing" width="400"/>
+
 Our domain is phubbing.
 
 Phubbing is a relatively new word which combines the word phone and snubbing.<br>
