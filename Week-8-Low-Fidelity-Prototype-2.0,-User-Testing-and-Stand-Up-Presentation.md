@@ -24,6 +24,8 @@
 
 
 # User Testing
+We conducted user testing for our low fidelity prototype with our users on Wednesday, 23rd, from 5-6pm to get their inputs and to see whether the prototype needs improvement. So far from the user feedback, they said that they enjoyed this idea and would make use of it with their partners.
+
 <img src="https://imgur.com/F2APdWK.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/u7DsKjG.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/OZkXCyn.jpg" alt="drawing" width="400"/>
@@ -34,6 +36,8 @@
 
 
 # Stand Up Presentation
+On Friday, 25th, 12-2pm we had our stand up presentation and had some feedback on how we would conceptualise and build on the medium fidelity prototype.
+
 <img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/ZB2qJ8F.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/ryS1NuH.jpg" alt="drawing" width="400"/>
