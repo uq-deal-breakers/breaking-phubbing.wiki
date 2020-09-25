@@ -1,4 +1,6 @@
 # Low Fidelity Prototype 2.0
+We started the week by meeting up on Monday, 21st, from 2 to 5pm to create the low fidelity prototype of the design opportunity as discussed in our proposal. We wanted to create this so that we could perform user testing on Wednesday and present our findings for our stand up on Friday's studio.
+
 <img src="https://imgur.com/KPL9haS.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/INVVHZI.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/Vw2TqsR.jpg" alt="drawing" width="400"/>
