@@ -54,11 +54,10 @@ We started with the secondary research which helped us understand the problem sp
 Phubbing is directly related to the level of comfort between the ‘phubber’ and the one being ignored so it’s most common in close relationships. Especially among couples, and it often happens in situations such as commuting, when in bed and when socialising with friends.<br>
 
 It was suggested that one important contributor was the fear of missing out.<br>
-We then gathered primary data through interviews to gain more insight and validate our research.
-The interviews confirmed that people usually engage in messaging and social media apps when phubbing and the main trigger of phubbing is notifications that pop up on the phone.<br>
-There are differences between age groups and what kind of apps they use, with older users spending time communicating and reading news, while younger users more often use social media and messaging applications.
-Partners do give each other personal time to use their phone, but when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
-
+We then gathered primary data through interviews to gain more insights and to validate our research.
+The interviews confirmed that people usually engage in messaging and social media apps when phubbing and the main trigger of phubbing was notifications that pop up on the phone.<br><br>
+The differences between age groups and what kind of apps they use are, with older users, they spend more time communicating and reading news, while younger users spend more time often on social media and messaging applications.<br>
+The partners do give each other personal time to use their phone, however when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
 
 <img src="https://imgur.com/BkrabPJ.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/dLo2z5L.jpg" alt="drawing" width="400"/>
