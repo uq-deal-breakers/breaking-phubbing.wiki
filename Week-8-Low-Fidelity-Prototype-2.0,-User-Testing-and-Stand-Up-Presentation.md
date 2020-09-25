@@ -45,8 +45,8 @@ On Friday, 25th, 12-2pm we had our stand up presentation and had some feedback o
 
 Our domain is phubbing.
 
-Phubbing is a relatively new word which combines the word phone and snubbing.
-It is therefore the act of ignoring someone consciously or unconsciously by paying attention to the smartphone instead.
+Phubbing is a relatively new word which combines the word phone and snubbing.<br>
+It is the act of ignoring someone consciously or unconsciously by paying attention to the smartphone instead.
 
 <img src="https://imgur.com/ryS1NuH.jpg" alt="drawing" width="400"/>
 
