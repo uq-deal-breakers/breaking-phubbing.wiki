@@ -1,5 +1,5 @@
 # Low Fidelity Prototype 2.0
-We started the week by meeting up on Monday, 21st, from 2 to 5pm to create the low fidelity prototype of the design opportunity as discussed in our proposal. We wanted to create this so that we could perform user testing on Wednesday and present our findings for our stand up on Friday's studio.
+We had a group meeting on Zoom on Tuesday, 22nd, from 12 to 1pm after the lecture to discuss the prototype and the week 8 presentation. Since our concept changed, we had to create a new low fidelity prototype that would take into account these changes. During the meeting, we assigned tasks to each member. Sajjad and Sindre were responsible for the pitch, Aurelie was in charge of designing the low fidelity prototype, and Jerome needed to work on the slides for the presentation. We wanted to have this meeting early in the week so that we could perform user testing on Wednesday and present our findings for our stand up during Friday's studio.
 
 <img src="https://imgur.com/KPL9haS.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/INVVHZI.jpg" alt="drawing" width="400"/>
