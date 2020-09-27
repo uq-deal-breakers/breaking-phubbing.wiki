@@ -50,7 +50,6 @@ Our domain is phubbing.
 Phubbing is a relatively new word which combines the word phone and snubbing.<br>
 It is the act of ignoring someone consciously or unconsciously by paying attention to the smartphone instead.
 
-
 <img src="https://imgur.com/ryS1NuH.jpg" alt="drawing" width="400"/>
 
 We started with the secondary research which helped us understand the problem space of smartphone addiction and the topic of phubbing.
