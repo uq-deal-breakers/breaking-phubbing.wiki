@@ -86,6 +86,7 @@ After the user activates the application, the lamp would light up based on the p
 
 Another reason why we choose to use a lamp with our application is because the interviews that we conducted with different couples and the domain research indicated that phubbing occurs mostly at home, which is considered by couples as a comfortable and safe environment.
 
+Other than using the lamp to alert the user, the application will also have a voice reminder system, which will tell the users to stop phubbing their partner either though a generic or personalised voice. The reason we have these physical cues is due to the overwhelming primary and secondary data we found which supported the fact that phubbing is usually subconscious. This will help prevent that and hopefully change their behaviour.
 
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/>
