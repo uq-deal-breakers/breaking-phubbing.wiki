@@ -65,6 +65,11 @@ It has also been revealed that partners do give each other personal time to use 
 
 The concept for our solution is we are designing an application which will be collaborated by both partners. This application would then be connected to a lamp to stop each other from phubbing.
 
+Firstly, both couple's phones will be connected to the lamp through the application.
+
+Next, by using the application, they can choose how they want it to be activated. They can either select the option of having the entire system be activated whenever any application is used, or they can select specific apps they consider to be the main cause of phubbing for them. This allows them to customise the way they use this application.
+
+We included customisability into our application as our research shows that different people phub in different ways which could be due to games, social media, or communication applications like Whatsapp.
 
 
 <img src="https://imgur.com/dLo2z5L.jpg" alt="drawing" width="400"/>
