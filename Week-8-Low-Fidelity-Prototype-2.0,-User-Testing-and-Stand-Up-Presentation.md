@@ -39,9 +39,8 @@ We conducted user testing for our low fidelity prototype with two users (both in
 <img src="https://imgur.com/0BXHbX5.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/g6uBSm8.jpg" alt="drawing" width="400"/>
 
-
 # Stand Up Presentation
-On Friday, 25th, 12-2pm we had our stand up presentation and had some feedback on how we would conceptualise and build on the medium fidelity prototype.
+On Friday, 25th, 12-2pm we had our stand up presentation and received some feedback on how we would conceptualise and build the medium fidelity prototype.
 
 <img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/><br><br>
 <img src="https://imgur.com/ZB2qJ8F.jpg" alt="drawing" width="400"/>
