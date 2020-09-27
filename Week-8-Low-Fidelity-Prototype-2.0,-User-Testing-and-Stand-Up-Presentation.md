@@ -91,7 +91,7 @@ Other than using the lamp to alert the user, the application will also have a vo
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/><br>
 These are the screens for the light and sound settings which would be shown in the application.<br>
 
-<img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/>
+<img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/xiVt9Md.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/pDU9zem.jpg" alt="drawing" width="400"/>
 
