@@ -4,9 +4,9 @@
 * Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
 * Summary: what is the problem/opportunity space and how did we address it?
 * Process: how did we tackle this problem? Use images and extended captions to explain the design process and how our ideas evolved. Mention any limitations and relevant theory.
-* Include a list of who did what in the project.
-Aurelie: low fidelity prototype, presentation slides, user testing, WIKI page
-Jerome: presentation slides, WIKI page
-Sajjad: week 8 pitch, user testing, WIKI page
+* Include a list of who did what in the project.<br>
+Aurelie: low fidelity prototype, presentation slides, user testing, WIKI page<br>
+Jerome: presentation slides, WIKI page<br>
+Sajjad: week 8 pitch, user testing, WIKI page<br>
 Sindre: week 8 pitch, user testing
 * Aim for no more than 1,000 words plus images. References not included in count. Reference in a any style, but be consistent.
