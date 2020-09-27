@@ -29,7 +29,7 @@ We had a group meeting on Zoom on Tuesday, 22nd, from 12 to 1pm after the lectur
 <img src="https://imgur.com/9IHgbUy.jpg" alt="drawing" width="400"/>
 
 # User Testing
-We conducted user testing for our low fidelity prototype with our users on Wednesday, 23rd, from 5-6pm to get their inputs and to see whether the prototype needs improvement. So far from the user feedback, they said that they enjoyed this idea and would make use of it with their partners.
+We conducted user testing for our low fidelity prototype with two users (both in a relationship and living with their partner) on Wednesday, 23rd, from 5 to 6pm to get their inputs and to see whether the prototype needs improvement. We performed a design walkthrough where we asked participants to complete several tasks using the prototype and at the end of the walkthrough, they were able to give their feedback and tell the team what they thought should stay the same, be modified, and/or be removed. The responses we got from our users were insightful. We learned that they found our idea interesting and would be interested in using the application with their partner. Participants understood the concept relatively well and managed to perform the tasks with ease and without taking too much time. However, users stated that some labels within the app should be changed since they didn't find them clear (e.g. the 'set times' navigation item or the 'save' button for the audio). 
 
 <img src="https://imgur.com/F2APdWK.jpg" alt="drawing" width="420"/>
 <img src="https://imgur.com/u7DsKjG.jpg" alt="drawing" width="400"/>
