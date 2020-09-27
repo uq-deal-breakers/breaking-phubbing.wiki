@@ -69,4 +69,6 @@ It has also been revealed that partners do give each other personal time to use 
 <img src="https://imgur.com/xiVt9Md.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/pDU9zem.jpg" alt="drawing" width="400"/>
 
+Brohi's speech
+
 # Next Steps
