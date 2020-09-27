@@ -63,7 +63,7 @@ It has also been revealed that partners do give each other personal time to use 
 
 <img src="https://imgur.com/BkrabPJ.jpg" alt="drawing" width="400"/>
 
-The concept for our solution is we are designing an application which will be collaborated by both partners. This application would then be connected to a lamp to stop each other from phubbing.
+The concept for our solution is that we are designing an application which will be collaborated by both partners. This application would then be connected to a lamp to stop each other from phubbing.
 
 Firstly, both couple's phones will be connected to the lamp through the application.
 
