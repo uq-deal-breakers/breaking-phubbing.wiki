@@ -1,3 +1,8 @@
 ### A suggested outline for the WIKI page:
 
-
+* Conference poster & promotional material: link to this up front so they can see it first;
+* Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
+* Summary: what is the problem/opportunity space and how did we address it?
+* Process: how did we tackle this problem? Use images and extended captions to explain the design process and how our ideas evolved. Mention any limitations and relevant theory.
+* Include a list of who did what in the project.
+* Aim for no more than 1,000 words plus images. References not included in count. Reference in a any style, but be consistent.
