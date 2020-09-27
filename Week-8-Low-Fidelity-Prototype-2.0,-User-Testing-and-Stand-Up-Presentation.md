@@ -82,17 +82,20 @@ This option allows us to have a more implicit solution by requiring less engagem
 
 The use of the application requires collaboration among the couple and thus, keeping the solution social. This addresses the social aspect of the domain.
 
-After users activate the application, the lamp would light up based on the partner that is phubbing. For e.g. blue if the male partner is phubbing or pink if the female partner is phubbing. They would also be able to personalise the lights based on their preferences.
+After the user activates the application, the lamp would light up based on the partner that is phubbing. For e.g. blue if the male partner is phubbing or pink if the female partner is phubbing. They would also be able to personalise the colours that they want.
 
-The reason why we chose a lamp connected to an application as a concept is because the interviews that we conducted with different couples as well as the domain research indicated that phubbing occurs mostly at home, which is considered by couples as a comfortable and safe environment.
+Another reason why we choose to use a lamp with our application is because the interviews that we conducted with different couples and the domain research indicated that phubbing occurs mostly at home, which is considered by couples as a comfortable and safe environment.
 
-Other than the light feature to alert users, the application will also have a voice reminder system, which will tell them to stop phubbing their partner either though a generic or personalised voice. 
-
-We decided to have these physical cues due to the overwhelming primary and secondary data that we found, which supported the fact that phubbing is usually subconscious. Our solution will help prevent that and hopefully change people's behaviours.
+Other than using the lamp to alert the user, the application will also have a voice reminder system, which will tell the users to stop phubbing their partner either though a generic or personalised voice. The reason we have these physical cues is due to the overwhelming primary and secondary data we found which supported the fact that phubbing is usually subconscious. This will help prevent that and hopefully change their behaviour.
 
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/>
+These are the screens for the light and sound settings which would be shown in the application.
+
 <img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/xiVt9Md.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/pDU9zem.jpg" alt="drawing" width="400"/>
 
 # Next Steps
+Based on the feedback we had for our stand up presentation, we considered some of the aspects that was advised to us.
+Moving forward for the medium fidelity prototype, we intend to test the light and voice features with couples that we have previously interviewed instead of the interfaces of the app.
+This would be done by getting them together in a particular space, which is the bedroom and having the lamp placed in the same environment so as to observe their reaction and by using the think aloud process to obtain their feedback to further improve in our high fidelity prototype.
