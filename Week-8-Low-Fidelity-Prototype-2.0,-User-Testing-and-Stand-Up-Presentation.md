@@ -89,7 +89,7 @@ Another reason why we choose to use a lamp with our application is because the i
 Other than using the lamp to alert the user, the application will also have a voice reminder system, which will tell the users to stop phubbing their partner either though a generic or personalised voice. The reason we have these physical cues is due to the overwhelming primary and secondary data we found which supported the fact that phubbing is usually subconscious. This will help prevent that and hopefully change their behaviour.
 
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/>
-These are the screens for the light and sound settings which would be shown in the application.
+These are the screens for the light and sound settings which would be shown in the application.<br>
 
 <img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/xiVt9Md.jpg" alt="drawing" width="400"/>
