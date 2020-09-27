@@ -73,12 +73,15 @@ We included customisability into our application as our research shows that diff
 
 
 <img src="https://imgur.com/dLo2z5L.jpg" alt="drawing" width="400"/>
+
 We have created a prototype to show our concept for solution.
 As mentioned before, after the user has completed the setup, they will have two different ways to use the application. 
 The first and primary way will be through an on/off button that will be on the home screen. So if the couple wants a quick phub free time, for e.g., having dinner together, they can press the ‘on’ button to activate the application.
 
 <img src="https://imgur.com/Rl36qc2.jpg" alt="drawing" width="400"/>
 
+Alternatively, to activate the application will be by setting certain times for when the application will be active on a daily or weekly basis. If the couple wants to be phub free from 7PM to 9PM every day, they will only create an event once and it will be active every day from there on. 
+This option allows us to have a more implicit solution by requiring less engagement from the users and they would not need to recall everyday as the application will be active in the background.
 
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/>
