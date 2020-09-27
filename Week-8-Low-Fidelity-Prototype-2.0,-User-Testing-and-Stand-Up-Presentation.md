@@ -77,12 +77,12 @@ The first and primary way will be through an on/off button that will be on the h
 
 <img src="https://imgur.com/Rl36qc2.jpg" alt="drawing" width="400"/>
 
-Alternatively, to activate the application will be by setting certain times for when the application will be active on a daily or weekly basis. If the couple wants to be phub free from 7PM to 9PM every day, they will only create an event once and it will be active every day from there on. 
+Alternatively, to activate the application the user will be able to set certain times for it to be active whether it is on a daily or weekly basis. If the user wants to be phub free from 7PM to 9PM every day, they will only create an event once and it will be active every day from there on. 
 This option allows us to have a more implicit solution by requiring less engagement from the users and they would not need to recall everyday as the application will be active in the background.
 
 The use of the application both ways require collaboration among the couple and thus, keeping the solution social. This addresses the social aspect of the domain.
 
-After the user activates the application, the lamp would light up based on which partner is phubbing. For e.g. blue if the male partner is phubbing or pink if the female partner is phubbing. They would also be able to customise the colours that they choose.
+After the user activates the application, the lamp would light up based on the partner that is phubbing. For e.g. blue if the male partner is phubbing or pink if the female partner is phubbing. They would also be able to personalise the colours that they want.
 
 Another reason why we choose to use a lamp with our application is because the interviews that we conducted with different couples and the domain research indicated that phubbing occurs mostly at home, which is considered by couples as a comfortable and safe environment.
 
