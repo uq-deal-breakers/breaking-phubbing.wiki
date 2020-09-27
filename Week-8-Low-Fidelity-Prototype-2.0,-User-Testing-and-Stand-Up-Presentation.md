@@ -62,6 +62,11 @@ Additionally, data from our secondary and primary research allowed the team to c
 It has also been revealed that partners do give each other personal time to use their phone. However, when this use is extending to a long period of time or happens during certain activities such as dinner, kids bedtime or planned couple activities, it becomes a problem.
 
 <img src="https://imgur.com/BkrabPJ.jpg" alt="drawing" width="400"/>
+
+The concept for our solution is we are designing an application which will be collaborated by both partners. This application would then be connected to a lamp to stop each other from phubbing.
+
+
+
 <img src="https://imgur.com/dLo2z5L.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/Rl36qc2.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/>
