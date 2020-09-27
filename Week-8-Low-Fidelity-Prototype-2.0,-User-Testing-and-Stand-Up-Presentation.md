@@ -57,7 +57,7 @@ Firstly, phubbing has been found to be directly related to the level of comfort 
 
 We then gathered primary data through interviews to gain more insights and to validate our secondary research. The interviews confirmed that people usually engage in messaging and social media apps when phubbing and that the main trigger of phubbing tends to be notifications that pop up on the phone.<br>
 
-Additionally, by collecting data from our secondary and primary research, the team confirmed that there exist differences between age groups and the types of apps they use, with older users spending more time communicating and reading news while younger users use mostly social media and messaging applications.<br>
+Additionally, data from our secondary and primary research allowed the team to confirm that there exist differences between age groups and the types of apps they use, with older users spending more time communicating and reading news while younger individuals use mostly social media and messaging applications.<br>
 
 It has also been revealed that partners do give each other personal time to use their phone. However, when this use is extending to a long period of time or happens during certain activities such as dinner, kids bedtime or planned couple activities, it becomes a problem.
 
