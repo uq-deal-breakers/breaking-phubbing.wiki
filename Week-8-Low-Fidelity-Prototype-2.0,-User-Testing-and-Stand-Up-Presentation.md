@@ -97,6 +97,6 @@ These are the screens for the light and sound settings which would be shown in t
 
 # Next Steps
 Based on the feedback we had for our stand up presentation, we considered what the tutors advised us to do.
-Previously, we conducted user testing on the interfaces.
-However, moving forward for the medium fidelity prototype, we intend to test the light and voice features with couples that we have previously interviewed.<br><br>
-This would be done by getting them together in a particular space, which is the bedroom and having the lamp placed in the same environment so as to observe their reaction and by using the think aloud process to obtain their feedback to further improve in our high fidelity prototype.
+Previously, we conducted user testing on the interfaces of the application.
+However, moving forward for the medium fidelity prototype, we intend to test the light and voice features with couples that we previously interviewed.
+This would be done by getting them together in a particular space (e.g. the living room, bedroom or dining room) and having the lamp placed in the environment we are exploring, that is the home setting, in order to observe their reactions and behaviours in a real but controlled environment. We plan to use the think aloud method to obtain their feedback with the aim of further improving our prototype.
