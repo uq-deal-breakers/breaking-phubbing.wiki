@@ -55,9 +55,11 @@ We started with secondary research which helped us understand the problem space 
 
 Firstly, phubbing has been found to be directly related to the level of comfort between the ‘phubber’ and the one being ignored. Consequently, it is most common in close relationships, and especially among couples. Moreover, research has shown that it often happens in situations such as commuting, when in bed, and when socialising with friends. It has also been suggested that one important contributor of phubbing was the fear of missing out (FOMO).<br>
 
-We then gathered primary data through interviews to gain more insights and to validate our secondary research. The interviews confirmed that people usually engage in messaging and social media apps when phubbing and that the main trigger of phubbing was notifications that pop up on the phone.<br><br>
-The differences between age groups and the types of apps they use are, with older users, they spend more time communicating and reading news, while younger users spend more time often on social media and messaging applications.<br>
-It was also found that partners do give each other personal time to use their phone, however when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
+We then gathered primary data through interviews to gain more insights and to validate our secondary research. The interviews confirmed that people usually engage in messaging and social media apps when phubbing and that the main trigger of phubbing tends to be notifications that pop up on the phone.<br>
+
+Additionally, by collecting data from our secondary and primary research, the team confirmed that there exist differences between age groups and the types of apps they use, with older users spending more time communicating and reading news while younger users use mostly social media and messaging applications.<br>
+
+It has also been revealed that partners do give each other personal time to use their phone. However, when this use is extending to a long period of time or happens during certain activities such as dinner, kids bedtime or planned couple activities, it becomes a problem.
 
 <img src="https://imgur.com/BkrabPJ.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/dLo2z5L.jpg" alt="drawing" width="400"/>
