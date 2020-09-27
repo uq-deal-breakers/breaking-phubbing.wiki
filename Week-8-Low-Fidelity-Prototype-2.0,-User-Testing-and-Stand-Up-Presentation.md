@@ -42,21 +42,22 @@ We conducted user testing for our low fidelity prototype with two users (both in
 # Stand Up Presentation
 On Friday, 25th, 12-2pm we had our stand up presentation and received some feedback on how we could conceptualise and build the medium fidelity prototype.
 
-<img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/><br><br>
+<img src="https://imgur.com/Pf2eRwx.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/ZB2qJ8F.jpg" alt="drawing" width="400"/>
 
-Our domain is phubbing.
+Our domain is phubbing.<br>
 
-Phubbing is a relatively new word which combines the word phone and snubbing.<br>
-It is the act of ignoring someone consciously or unconsciously by paying attention to the smartphone instead.
+Phubbing is a relatively new word which combines the words 'phone' and 'snubbing'. It is the act of ignoring someone consciously or unconsciously and paying attention to your smartphone instead.
 
 <img src="https://imgur.com/ryS1NuH.jpg" alt="drawing" width="400"/>
 
 We started with the secondary research which helped us understand the problem space of smartphone addiction and the topic of phubbing.
 Phubbing is directly related to the level of comfort between the ‘phubber’ and the one being ignored so it’s most common in close relationships. Especially among couples, and it often happens in situations such as commuting, when in bed and when socialising with friends.<br>
 
-It was suggested that one important contributor was the fear of missing out.<br>
+It was suggested that one important contributor was the fear of missing out (FOMO).<br>
+
 We then gathered primary data through interviews to gain more insights and to validate our research.
+
 The interviews confirmed that people usually engage in messaging and social media apps when phubbing and the main trigger of phubbing was notifications that pop up on the phone.<br><br>
 The differences between age groups and the types of apps they use are, with older users, they spend more time communicating and reading news, while younger users spend more time often on social media and messaging applications.<br>
 It was also found that partners do give each other personal time to use their phone, however when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
@@ -69,6 +70,4 @@ It was also found that partners do give each other personal time to use their ph
 <img src="https://imgur.com/xiVt9Md.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/pDU9zem.jpg" alt="drawing" width="400"/>
 
-# Further Ideation
-
-
+# Next Steps
