@@ -53,13 +53,9 @@ Phubbing is a relatively new word which combines the words 'phone' and 'snubbing
 
 We started with secondary research which helped us understand the problem space of smartphone addiction and the topic of phubbing.<br>
 
-Firstly, phubbing has been found to be directly related to the level of comfort between the ‘phubber’ and the one being ignored. Consequently, it is most common in close relationships, and especially among couples. Moreover, it often happens in situations such as commuting, when in bed and when socialising with friends.<br>
+Firstly, phubbing has been found to be directly related to the level of comfort between the ‘phubber’ and the one being ignored. Consequently, it is most common in close relationships, and especially among couples. Moreover, research has shown that it often happens in situations such as commuting, when in bed, and when socialising with friends. It has also been suggested that one important contributor of phubbing was the fear of missing out (FOMO).<br>
 
-It was suggested that one important contributor was the fear of missing out (FOMO).<br>
-
-We then gathered primary data through interviews to gain more insights and to validate our research.
-
-The interviews confirmed that people usually engage in messaging and social media apps when phubbing and the main trigger of phubbing was notifications that pop up on the phone.<br><br>
+We then gathered primary data through interviews to gain more insights and to validate our secondary research. The interviews confirmed that people usually engage in messaging and social media apps when phubbing and that the main trigger of phubbing was notifications that pop up on the phone.<br><br>
 The differences between age groups and the types of apps they use are, with older users, they spend more time communicating and reading news, while younger users spend more time often on social media and messaging applications.<br>
 It was also found that partners do give each other personal time to use their phone, however when this use is extending to a long period of time, or happens during certain activities such as dinner, kids bedtime or planned activities it becomes a problem.
 
