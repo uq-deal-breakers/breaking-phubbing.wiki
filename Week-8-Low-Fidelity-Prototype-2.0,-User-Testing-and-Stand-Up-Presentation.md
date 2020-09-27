@@ -51,8 +51,9 @@ Phubbing is a relatively new word which combines the words 'phone' and 'snubbing
 
 <img src="https://imgur.com/ryS1NuH.jpg" alt="drawing" width="400"/>
 
-We started with the secondary research which helped us understand the problem space of smartphone addiction and the topic of phubbing.
-Phubbing is directly related to the level of comfort between the ‘phubber’ and the one being ignored so it’s most common in close relationships. Especially among couples, and it often happens in situations such as commuting, when in bed and when socialising with friends.<br>
+We started with secondary research which helped us understand the problem space of smartphone addiction and the topic of phubbing.<br>
+
+Firstly, phubbing has been found to be directly related to the level of comfort between the ‘phubber’ and the one being ignored. Consequently, it is most common in close relationships, and especially among couples. Moreover, it often happens in situations such as commuting, when in bed and when socialising with friends.<br>
 
 It was suggested that one important contributor was the fear of missing out (FOMO).<br>
 
