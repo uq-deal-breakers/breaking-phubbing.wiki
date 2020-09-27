@@ -23,7 +23,7 @@ We had a group meeting on Zoom on Tuesday, 22nd, from 12 to 1pm after the lectur
 <img src="https://imgur.com/EN3bkQL.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/Cs6OoaI.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/WbY6M82.jpg" alt="drawing" width="400"/>
-
+<img src="https://imgur.com/hZpFEJG.jpg" alt="drawing" width="400"/>
 
 # User Testing
 We conducted user testing for our low fidelity prototype with our users on Wednesday, 23rd, from 5-6pm to get their inputs and to see whether the prototype needs improvement. So far from the user feedback, they said that they enjoyed this idea and would make use of it with their partners.
