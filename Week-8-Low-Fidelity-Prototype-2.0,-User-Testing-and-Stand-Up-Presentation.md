@@ -88,7 +88,7 @@ The reason why we chose a lamp connected to an application as a concept is becau
 
 Other than the light feature to alert users, the application will also have a voice reminder system, which will tell them to stop phubbing their partner either though a generic or personalised voice. 
 
-We decided to have these physical cues due to the overwhelming primary and secondary data that we found, which supported the fact that phubbing is usually subconscious. Our solution will help prevent that and hopefully change their behaviour.
+We decided to have these physical cues due to the overwhelming primary and secondary data that we found, which supported the fact that phubbing is usually subconscious. Our solution will help prevent that and hopefully change people's behaviours.
 
 <img src="https://imgur.com/NAg1KYh.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/uWGLW9p.jpg" alt="drawing" width="400"/>
