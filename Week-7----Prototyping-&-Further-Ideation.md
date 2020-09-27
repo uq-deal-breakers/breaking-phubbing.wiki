@@ -1,6 +1,6 @@
 # Paper Prototyping
 
-We started the week by meeting up on Monday, 14th, from 2 to 5pm to create the paper prototype of the design opportunity as discussed in our proposal. We wanted to create this beforehand to get feedback from the tutors in our studio on Friday and then conduct evaluations prior to the standups next week. 
+We started the week by meeting up on Monday, 14th, from 2 to 5pm to create the paper prototype of the design opportunity as discussed in our proposal. We wanted to create this beforehand to get feedback from the tutors in our studio on Friday and then conduct evaluations prior to the standup next week. 
 
 <img src="https://imgur.com/KuXxT2P.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/132fhdK.jpg" alt="drawing" width="400"/>
