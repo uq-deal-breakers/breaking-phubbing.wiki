@@ -5,7 +5,7 @@
 * Summary: what is the problem/opportunity space and how did we address it?
 * Process: how did we tackle this problem? Use images and extended captions to explain the design process and how our ideas evolved. Mention any limitations and relevant theory.
 * Include a list of who did what in the project.<br>
-Aurelie: low fidelity prototype, presentation slides, user testing, WIKI page<br>
+Aurelie: low fidelity prototype, presentation slides, user testing, WIKI page, logo<br>
 Jerome: presentation slides, WIKI page<br>
 Sajjad: week 8 pitch, user testing, WIKI page<br>
 Sindre: week 8 pitch, user testing
