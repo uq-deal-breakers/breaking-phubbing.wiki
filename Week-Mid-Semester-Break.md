@@ -1,4 +1,4 @@
-With the project going ahead we took the opportunity to meet on Friday during the mid semester break via Zoom. The agenda was to evaluate the stand up in the previous week, discuss the medium fidelity prototypes, how to do the evaluation and divide future work.
+With the project going ahead we took the opportunity to meet on Friday during the mid semester break via Zoom. The agenda was to evaluate the stand up in the previous week, discuss the medium fidelity prototype, how to do the evaluation and divide future work.
 
 <img src="https://imgur.com/wZ7KR8Y.jpg" alt="meeting" width="400"/>
 
