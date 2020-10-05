@@ -1,4 +1,4 @@
-![lamps](https://imgur.com/a/6oi3QxW)# Online Meeting
+[lamps](https://imgur.com/a/6oi3QxW)# Online Meeting
 
 <img src="https://imgur.com/wZ7KR8Y.jpg" alt="meeting" width="400"/>
 
