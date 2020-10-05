@@ -6,9 +6,8 @@ For the medium fidelity prototype we have two different components, the physical
 
 We discussed how to evaluate the different prototypes. The hardware will be installed and tested in a users home and controlled manually with an app that belongs to the lightbulb. This will be done by the partner being phubbed and the goal of this evaluation is to collect some data on the emotional effect and reaction of the light as a concept to make the partner aware that they are phubbing. In the final product this would be integrated into our own software. The medium fidelity prototype software will be user tested to uncover any problem-points in the interface and get user feedback.
 
-We also discussed the promotional material for the project, including planning scenes for the promotional video and design and theme for the poster. 
+We also discussed the promotional materials for the project, including planning scenes for the promotional video and design and theme for the poster. 
 
-We finished the meeting by diving work for the coming week and planning the upcoming prototype evaluations. The plan is to have the prototypes finished by Friday, week 9 so we can start the evaluations on following weekend and in week 10 which is according to our work plan.
-Kickstarter video ideation 
+We finished the meeting by diving work for the coming week and planning the upcoming prototype evaluations. The plan is to have the prototypes finished by Friday, week 9 so we can start the evaluations on fhe following weekend and in week 10 which goes according to plan.
 
 ![lamps](https://i.imgur.com/rwjUthf.png?1)
