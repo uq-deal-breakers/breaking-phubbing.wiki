@@ -1,5 +1,5 @@
 # Week 9 Friday Studio
-On 9 September 2020,
+On 9 September 2020, the team presented the Medium Fidelity Prototype that was created from the Low Fidelity Prototype. 
 
 # Medium Fidelity Prototype
 <img src="https://imgur.com/XDtvOO9.jpg" alt="drawing" width="400"/>
