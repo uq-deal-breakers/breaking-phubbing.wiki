@@ -1,7 +1,9 @@
 Week 9
 
+#Friday Studio
 On Friday, 9 September 2020
 
+#Medium Fidelity Prototype
 <img src="https://imgur.com/XDtvOO9.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/dwWRFPW.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/VN5b6QV.jpg" alt="drawing" width="400"/>
@@ -22,7 +24,7 @@ On Friday, 9 September 2020
 <a href="https://xd.adobe.com/embed/ce45fbbc-e9d6-481f-8ac8-29f55d1c2ae3-9b16/"> Medium Fidelity Prototype Link</a></br></br></br>
 
 
-
+#Future Plans for High Fidelity Prototype
 <img src="https://imgur.com/n0LM3dq.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/ehYW80L.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/Wewr9iz.jpg" alt="drawing" width="400"/><br>
