@@ -1,5 +1,3 @@
-# Week 9 Friday Studio
-
 The team completed the Medium Fidelity Prototype that was created from the Low Fidelity Prototype. The main purpose of doing this is to iterate on the previous prototype based on user feedback and to conduct further user testing.
 
 # Medium Fidelity Prototype
