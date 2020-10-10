@@ -1,9 +1,6 @@
 # Week 9 Friday Studio
-**Summary: what is the problem/opportunity space and how did you address it?**
-**• Process: how did you tackle this problem? Use images and extended captions to**
-**explain the design process and how your ideas evolved. Mention any limitations and relevant theory.**
 
-The team presented the Medium Fidelity Prototype to the tutors that was created from the Low Fidelity Prototype. The main purpose of doing this is to iterate on the previous prototype based on user feedback and to simulate interactions with our users.
+The team completed the Medium Fidelity Prototype that was created from the Low Fidelity Prototype. The main purpose of doing this is to iterate on the previous prototype based on user feedback and to conduct further user testing.
 
 # Medium Fidelity Prototype
 <img src="https://imgur.com/XDtvOO9.jpg" alt="drawing" width="400"/>
@@ -28,7 +25,7 @@ The team presented the Medium Fidelity Prototype to the tutors that was created 
 
 # Next Steps for High Fidelity Prototype
 
-At first, the team was unsure on the next steps of the high fidelity prototype on whether it was suitable and appropriate as a proof-of-concept by just creating using adobe xd. However after consulting with the tutors, it was suggested that the main focus should be a physical prototype that would allow users to test and be able to interact with it during the tradeshow. With limited time on hand, the team then made use of their previous expertise from digital prototyping course to create paper prototype/sketches on how the final prototype using Arduino would be as shown below.
+At first, the problem was that the team was unsure on the next steps of the high fidelity prototype on whether it was suitable and appropriate as a proof-of-concept by just creating using adobe xd. However after consulting with the tutors, it was suggested that the main focus should be a physical prototype that would allow users to test and be able to interact with it during the tradeshow. With limited time on hand, the team then made use of their previous expertise from digital prototyping course to create paper prototype/sketches on how the final prototype using Arduino would be as shown below.
 
 <img src="https://imgur.com/n0LM3dq.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/ehYW80L.jpg" alt="drawing" width="400"/><br>
