@@ -1,4 +1,4 @@
-The team completed the Medium Fidelity Prototype that was created from the Low Fidelity Prototype. The main purpose of doing this is to iterate on the previous prototype based on user feedback and to conduct further user evaluations for the High Fidelity Prototype.
+The team completed the Medium Fidelity Prototype that was created from the Low Fidelity Prototype. The main purpose of doing this is to iterate on the previous prototype based on user feedback and to conduct further user evaluations to be used for the High Fidelity Prototype.
 # Medium Fidelity Prototype
 <img src="https://imgur.com/XDtvOO9.jpg" alt="drawing" width="400"/>
 <img src="https://imgur.com/dwWRFPW.jpg" alt="drawing" width="400"/>
