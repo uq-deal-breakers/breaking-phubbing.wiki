@@ -1,5 +1,9 @@
 # Week 9 Friday Studio
-On 9 September 2020, the team presented the Medium Fidelity Prototype that was created from the Low Fidelity Prototype.
+**Summary: what is the problem/opportunity space and how did you address it?**
+**• Process: how did you tackle this problem? Use images and extended captions to**
+**explain the design process and how your ideas evolved. Mention any limitations and relevant theory.**
+
+The team presented the Medium Fidelity Prototype to the tutors that was created from the Low Fidelity Prototype. The main purpose of doing this is to iterate on the previous prototype based on user feedback and to simulate interactions with our users.
 
 # Medium Fidelity Prototype
 <img src="https://imgur.com/XDtvOO9.jpg" alt="drawing" width="400"/>
