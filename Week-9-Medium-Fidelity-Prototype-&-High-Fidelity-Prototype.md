@@ -22,7 +22,7 @@ The team completed the Medium Fidelity Prototype that was created from the Low F
 
 # Next Steps for High Fidelity Prototype
 
-At first, the problem was that the team was unsure on the next steps of the high fidelity prototype on whether it was suitable and appropriate as a proof-of-concept by just creating using adobe xd. However after consulting with the tutors, it was suggested that the main focus should be a physical prototype that would allow users to test and be able to interact with it during the tradeshow. With limited time on hand, the team then made use of their previous expertise from digital prototyping course to create paper prototype/sketches on how the final prototype using Arduino would be as shown below.
+To begin with, the problem was that the team was unsure about what to do next for the high fidelity prototype and whether it was suitable and appropriate to create it using Adobe XD only. However, after consulting with the tutors, it was suggested that the main focus should be on building a physical prototype that would allow users to test it and be able to interact with it during the tradeshow. With limited time on hand, the team then made use of their previous expertise from the Digital Prototyping course to draw sketches of the final prototype, which are shown below. We decided to use Arduino as the basis for the last prototype and started to do some research about what will be needed for the circuit in order to convey our main design concept.
 
 <img src="https://imgur.com/n0LM3dq.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/ehYW80L.jpg" alt="drawing" width="400"/><br>
