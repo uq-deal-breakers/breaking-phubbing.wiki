@@ -8,5 +8,5 @@
 Aurelie: low fidelity prototype, presentation slides, user testing, WIKI page, logo, high fidelity prototype (HTML/CSS/JavaScript)<br>
 Jerome: presentation slides, WIKI page, medium fidelity prototype, week 10 pitch<br>
 Sajjad: week 8 pitch, user testing, WIKI page, medium fidelity prototype<br>
-Sindre: week 8 pitch, user testing, WIKI page, week 10 pitch
+Sindre: week 8 pitch, user testing, WIKI page, week 10 pitch, high fidelity prototype (Arduino)
 * Aim for no more than 1,000 words plus images. References not included in count. Reference in a any style, but be consistent.
