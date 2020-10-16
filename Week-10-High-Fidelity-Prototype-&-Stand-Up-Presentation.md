@@ -1,3 +1,5 @@
+## ** In progress
+
 # Project Meeting
 The team conducted a meeting on Wednesday 14th October to discuss and work on the high fidelity prototype.<br>
 <img src="https://imgur.com/ta5bv2o.jpg" alt="drawing" width="400"/><br>
