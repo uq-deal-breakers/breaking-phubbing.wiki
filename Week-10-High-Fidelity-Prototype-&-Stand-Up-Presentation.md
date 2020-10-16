@@ -7,7 +7,7 @@ The team conducted a meeting on Wednesday 14th October to discuss and work on th
 [![High Fidelity Prototype](https://imgur.com/YXLwKYx.jpg)](https://www.youtube.com/watch?v=BBpuUi32vzA "High Fidelity Prototype")
 
 # Stand Up Presentation
-According to the feedback given by the tutors, we had to specify the scenarios in which our prototype is catering for and to do user evaluations on both partners in a relationship instead of just 1 partner.
+According to the feedback given by the tutors after our presentation, we need to consider the different scenarios in which our prototype fits in and to do several user evaluations, preferably with both partners in a relationship instead of just one partner in order to gain insights into both sides.
 
 <img src="https://imgur.com/Je5xJPw.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/amWjg8A.jpg" alt="drawing" width="400"/><br>
@@ -18,5 +18,5 @@ According to the feedback given by the tutors, we had to specify the scenarios i
 <img src="https://imgur.com/e0rA5Y3.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/w5509PB.jpg" alt="drawing" width="400"/><br>
 
-# Future steps
-The team intends to conduct user testing with our users on Monday 19th October to get their feedback on the prototype.
+# Next Steps
+The team intends to conduct user testing with users on Monday 19th of October to get their feedback on the prototype with the aim of improving it. 
