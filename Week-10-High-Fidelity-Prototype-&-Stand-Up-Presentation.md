@@ -1,3 +1,4 @@
+# Overview
 After the team completed the medium fidelity prototype which is according to the project plan, we intended to do some user testing and evaluations with our users however, after consulting with the tutors from last friday’s studio, it was suggested that our proof-of-concept prototype should incorporate a better representation of our solution related to social and mobile issues to our users, hence the team decided to make use of an Arduino that compliments the existing medium fidelity prototype which was done using adobe xd.
 
 # Project Meeting
