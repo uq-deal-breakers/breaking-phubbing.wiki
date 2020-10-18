@@ -1,7 +1,9 @@
 After the team completed the medium fidelity prototype which is according to the project plan, we intended to do some user testing and evaluations with our users however, after consulting with the tutors from last friday’s studio, it was suggested that our proof-of-concept prototype should incorporate a better representation of our solution related to social and mobile issues to our users, hence the team decided to make use of an Arduino that compliments the existing medium fidelity prototype which was done using adobe xd.
 
 # Project Meeting
-The team conducted a meeting on Wednesday 14th October to discuss and work on the high fidelity prototype.<br>
+Based on last week’s team meeting, we produced some sketches which depicts how the high-fidelity prototype would look like. Then, we made a list and bought the Arduino components required.<br><br>
+The team conducted a meeting on Wednesday 14th October to discuss and start on the high-fidelity prototype. It was mainly focused on refreshing the team’s Arduino skills by conducting research and familiarising of the Arduino components as well as writing of codes. The main challenge that the team faced was connecting the sensors and components to the main Arduino board as they had different ports which was not clearly labelled. One example was the RGB ring light which had six wires – three labelled the same as the other three. Initially, we tested using the first three wires and it worked. We disconnected the light to test the other sensors but after reconnecting the light, it did not work the second time, and we spent hours trying to make the light work again.<br><br>
+One thing which we learnt was to take photos of the prototype that initially worked for future reference so that we would not have to spend additional time reconfiguring the prototype again.<br><br>
 <img src="https://imgur.com/ta5bv2o.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/YIhT5qV.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/0CaYBWU.jpg" alt="drawing" width="400"/><br>
