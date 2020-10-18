@@ -34,4 +34,4 @@ Another feedback was to conduct further user testing with both parties in a rela
 <img src="https://imgur.com/w5509PB.jpg" alt="drawing" width="400"/><br>
 
 # Next Steps
-The team intends to conduct user testing with users on Monday 19th of October to get their feedback on the prototype with the aim of improving it. 
+With the high fidelity prototype completed, the team intends to conduct user testing with users on Monday, 19th October to get their inputs required for evaluations and to further iterate on the high fidelity prototype.
