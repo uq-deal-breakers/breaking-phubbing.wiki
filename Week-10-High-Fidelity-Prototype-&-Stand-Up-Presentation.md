@@ -1,5 +1,8 @@
 # Overview
-After the team completed the medium fidelity prototype according to the project plan, we intended to do some user testing and evaluations with users. However, after consulting with the tutors during last friday’s studio, it was suggested that our proof-of-concept prototype should incorporate a better representation of our solution related to social and mobile issues. Hence the team decided to make use of an Arduino kit, which would compliment the existing medium fidelity prototype that was done using Adobe XD.
+After the team completed the medium fidelity prototype according to the project plan, we intended to do some user testing and evaluations with users. However, after consulting with the tutors during last friday’s studio, it was suggested that our proof-of-concept prototype should incorporate a better representation of our solution related to social and mobile issues. Hence the team decided to make use of an Arduino kit, which would compliment the existing medium fidelity prototype that was done using Adobe XD. Even though the Adobe XD prototype allowed for some interactivity, it was very limited so in order to solve this problem, the interfaces of the application were then created using HTML, CSS, and JavaScript, which made the prototype more interactive and responsive (see images below)
+
+<img src="https://imgur.com/5Q1eD6u.png" alt="drawing" width="400"/><br>
+<img src="https://imgur.com/1quho8q.png" alt="drawing" width="400"/><br>
 
 # Project Meeting
 During last week’s team meeting, we produced some sketches which illustrated how the high fidelity prototype would work and look like. Then, we made a list and bought the Arduino components that were needed to build the prototype.<br><br>
