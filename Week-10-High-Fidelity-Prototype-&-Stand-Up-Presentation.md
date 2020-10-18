@@ -12,7 +12,10 @@ This is how we got the RGB ring light to work initially by connecting the first 
 We did an incremental process of adding the various components and testing of the prototype at every stage. Here’s the prototype with the PIR motion sensor and RGB ring light connected to the main Arduino board.<br><br>
 
 <img src="https://imgur.com/MNrIG8t.jpg" alt="drawing" width="400"/><br>
-[![High Fidelity Prototype](https://imgur.com/YXLwKYx.jpg)](https://www.youtube.com/watch?v=BBpuUi32vzA "High Fidelity Prototype")
+Finally, we tested the PIR motion sensor with the sound recording sensor and the speaker which was connected to the main Arduino board.<br><br>
+
+[![High Fidelity Prototype](https://imgur.com/YXLwKYx.jpg)](https://www.youtube.com/watch?v=BBpuUi32vzA "High Fidelity Prototype")<br>
+Here is the video of how the entire Arduino prototype would work when it is activated through the app.<br><br>
 
 # Stand Up Presentation
 According to the feedback given by the tutors after our presentation, we need to consider the different scenarios in which our prototype fits in/applies to and to do several user evaluations, preferably with both partners in a relationship instead of just one partner in order to gain insights into both sides.
