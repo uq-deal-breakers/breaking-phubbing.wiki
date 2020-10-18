@@ -3,10 +3,14 @@ After the team completed the medium fidelity prototype which is according to the
 # Project Meeting
 Based on last week’s team meeting, we produced some sketches which depicts how the high-fidelity prototype would look like. Then, we made a list and bought the Arduino components required.<br><br>
 The team conducted a meeting on Wednesday 14th October to discuss and start on the high-fidelity prototype. It was mainly focused on refreshing the team’s Arduino skills by conducting research and familiarising of the Arduino components as well as writing of codes. The main challenge that the team faced was connecting the sensors and components to the main Arduino board as they had different ports which was not clearly labelled. One example was the RGB ring light which had six wires – three labelled the same as the other three. Initially, we tested using the first three wires and it worked. We disconnected the light to test the other sensors but after reconnecting the light, it did not work the second time, and we spent hours trying to make the light work again.<br><br>
-One thing which we learnt was to take photos of the prototype that initially worked for future reference so that we would not have to spend additional time reconfiguring the prototype again.<br><br>
+One thing which we learnt was to take photos of the prototype that initially worked for future reference so that we would not have to spend additional time reconfiguring the prototype should something not work in future.<br><br>
 <img src="https://imgur.com/ta5bv2o.jpg" alt="drawing" width="400"/><br>
+This is how we got the RGB ring light to work initially by connecting the first three wires to the main Arduino board.<br><br>
+
 <img src="https://imgur.com/YIhT5qV.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/0CaYBWU.jpg" alt="drawing" width="400"/><br>
+We did an incremental process of adding the various components and testing of the prototype at every stage. Here’s the prototype with the PIR motion sensor and RGB ring light connected to the main Arduino board.<br><br>
+
 <img src="https://imgur.com/MNrIG8t.jpg" alt="drawing" width="400"/><br>
 [![High Fidelity Prototype](https://imgur.com/YXLwKYx.jpg)](https://www.youtube.com/watch?v=BBpuUi32vzA "High Fidelity Prototype")
 
