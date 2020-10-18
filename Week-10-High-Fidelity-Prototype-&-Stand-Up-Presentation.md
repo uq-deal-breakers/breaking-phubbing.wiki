@@ -19,7 +19,10 @@ Finally, we tested the PIR motion sensor with the sound recording sensor and the
 Here is the video of how the entire Arduino prototype would work when it is activated through the app.<br><br>
 
 # Stand Up Presentation
-According to the feedback given by the tutors after our presentation, we need to consider the different scenarios in which our prototype fits in/applies to and to do several user evaluations, preferably with both partners in a relationship instead of just one partner in order to gain insights into both sides.
+We had our second stand up presentation on Friday studio which we presented using a scenario to better explain how our concept would fit in and relate to social and mobile issues regarding phubbing.<br><br>
+The feedback given by the tutors was to consider using more scenarios to explain how our prototype would be effective for couples who phub one another and to further elaborate on the couples that we are targeting. Not all couples who use their phones in front of their partners are phubbing and that is why we implemented the function of setting specific apps to be activated when the couple uses it.<br><br>
+Another feedback was to conduct further user testing with both parties in a relationship and to outline the evaluation methods for our prototype.<br><br>
+
 
 <img src="https://imgur.com/Je5xJPw.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/amWjg8A.jpg" alt="drawing" width="400"/><br>
