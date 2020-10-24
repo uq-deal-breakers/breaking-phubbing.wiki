@@ -1,10 +1,10 @@
 Week 11
 
 <img src="https://imgur.com/0mwe61O.jpg" alt="drawing" width="400"/><br>
-<img src=".jpg" alt="drawing" width="400"/><br>
-<img src=".jpg" alt="drawing" width="400"/><br>
-<img src=".jpg" alt="drawing" width="400"/><br>
-<img src=".jpg" alt="drawing" width="400"/><br>
+<img src="https://imgur.com/BhtZjkt.jpg" alt="drawing" width="400"/><br>
+<img src="https://imgur.com/pQ3Nkxb.jpg" alt="drawing" width="400"/><br>
+<img src="https://imgur.com/iDfFVxe.jpg" alt="drawing" width="400"/><br>
+<img src="https://imgur.com/pO3OF3A.jpg" alt="drawing" width="400"/><br>
 <img src=".jpg" alt="drawing" width="400"/><br>
 <img src=".jpg" alt="drawing" width="400"/><br>
 <img src=".jpg" alt="drawing" width="400"/><br>
