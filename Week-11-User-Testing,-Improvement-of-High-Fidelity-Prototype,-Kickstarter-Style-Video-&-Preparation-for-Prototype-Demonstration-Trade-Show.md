@@ -26,10 +26,9 @@ The main feedback that we obtained during the testing session was:
 
 # Improvement of High Fidelity
 
-
+<img src="https://imgur.com/2nA5CrH.jpg" alt="drawing" width="400"/><br>
 
 # Kickstarter Style Video
-
 
 
 # Preparation for Prototype Demonstration Trade Show
