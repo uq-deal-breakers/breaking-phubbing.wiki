@@ -26,4 +26,4 @@
 
 
 
-# Preparation for Prototype Demonstration Tradeshow
+# Preparation for Prototype Demonstration Trade Show
