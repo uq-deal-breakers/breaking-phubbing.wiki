@@ -25,8 +25,10 @@ The main feedback that we obtained during the testing session was:
 <img src="https://imgur.com/gVOxyUM.jpg" alt="drawing" width="400"/><br>
 
 # Improvement of High Fidelity Prototype
+The team incorporated user feedback and made changes based on them.<br><br>
 
 <img src="https://imgur.com/2nA5CrH.jpg" alt="drawing" width="400"/><br>
+The lamp light was changed into two different colours when both partners are phubbing one another.<br>
 
 # Kickstarter Style Video
 
