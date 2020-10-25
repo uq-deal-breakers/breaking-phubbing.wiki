@@ -8,7 +8,7 @@ Concept: To address this issue, our idea is to build a lamp that is connected to
 * Process: how did we tackle this problem? Use images and extended captions to explain the design process and how our ideas evolved. Mention any limitations and relevant theory.
 * Include a list of who did what in the project.<br>
 Aurelie: low fidelity prototype, presentation slides, user testing, [medium] WIKI page, logo, high fidelity prototype (HTML/CSS/JavaScript), [minor] high fidelity prototype (Arduino), poster<br>
-Jerome: presentation slides, WIKI page, medium fidelity prototype, week 10 pitch, [minor] high fidelity prototype (Arduino)<br>
+Jerome: presentation slides, [main] WIKI page, medium fidelity prototype, week 10 pitch, [minor] high fidelity prototype (Arduino)<br>
 Sajjad: week 8 pitch, user testing, [minor] WIKI page, medium fidelity prototype, video<br>
 Sindre: week 8 pitch, user testing, [minor] WIKI page, week 10 pitch, [main] high fidelity prototype (Arduino)
 * Aim for no more than 1,000 words plus images. References not included in count. Reference in a any style, but be consistent.
