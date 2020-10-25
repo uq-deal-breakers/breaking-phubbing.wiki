@@ -30,9 +30,8 @@ The colour of the light is changed to a neutral colour (e.g. white) when no one 
 <img src="https://imgur.com/2nA5CrH.jpg" alt="drawing" width="400"/><br>
 The lamp displays two different colours when both partners are phubbing one another.<br><br>
 
-The team has made changes to increase the volume of the audio emitted by the speaker.<br><br>
-
-The team has made changes to decrease the brightness of the light.<br><br>
+The team has made changes to increase the volume of the audio emitted by the speaker.
+The team has made changes to decrease the brightness of the light.<br>
 
 # Kickstarter Style Video
 On Friday, 23rd of October, the team had a storyboard ready that was used to film and narrate our Kickstarter style video. Different scenes were filmed and used to create the video, which conveys how our concept designed for a specific location (i.e. the home) fits within the social and mobile computing field.<br><br>
