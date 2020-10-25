@@ -24,11 +24,10 @@ The main feedback that we obtained during the testing session was:
 <img src="https://imgur.com/6rjsnPl.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/gVOxyUM.jpg" alt="drawing" width="400"/><br>
 
-# Improvement of High Fidelity
+# Improvement of High Fidelity Prototype
 
 <img src="https://imgur.com/2nA5CrH.jpg" alt="drawing" width="400"/><br>
 
 # Kickstarter Style Video
-
 
 # Preparation for Prototype Demonstration Trade Show
