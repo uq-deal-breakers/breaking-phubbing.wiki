@@ -40,4 +40,5 @@ On Friday, 23rd of October, the team had a storyboard ready that was used to fil
 <img src="https://imgur.com/ydulWdU.jpg" alt="drawing" width="400"/><br>
 
 # Preparation for Prototype Demonstration Exhibit
+<img src="https://imgur.com/9Qjpm7X.jpg" alt="drawing" width="400"/><br><br>
 The team came up with a scenario and prepared some props for the exhibit. We got hold of a tablecloth as well as a vase with some flowers to simulate the experience of phubbing while users are at the dining table.
