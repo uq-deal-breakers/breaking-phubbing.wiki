@@ -6,7 +6,7 @@ The lamp works in four different ways:
 1. When no one is phubbing, the light would be (e.g. white) with no audio.
 2. When partner one is phubbing, the light would be (e.g. blue) with audio.
 3. When partner two is phubbing, the light would be (e.g. red) with audio.
-4. When both partners are phubbing one another, the light would be (e.g. half red and half blue)with audio.<br>
+4. When both partners are phubbing one another, the light would be (e.g. half red and half blue) with audio.<br>
 
 <img src="https://imgur.com/eStUVAc.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/YhoaJRt.jpg" alt="drawing" width="400"/><br>
