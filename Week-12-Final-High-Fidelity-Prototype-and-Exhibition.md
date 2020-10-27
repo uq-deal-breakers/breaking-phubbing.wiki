@@ -1,13 +1,12 @@
 # Final High Fidelity Prototype
 
-Based on further user evaluations conducted over the week, the team has further improved on the form of the prototype based on the intended purpose of conveying our concept to the issue of phubbing. One significant problem that the user mentioned was that the motion sensors were not being optimal and the lamp light was not working as intended to be, hence the team changed the motion sensors to buttons to increase the accuracy of the prototype.<br><br>
+Based on additional user evaluations conducted over the week, the team has further improved the form of the prototype considering the intended purpose of conveying our concept and how it can prevent phubbing. One significant problem that users mentioned was that the motion sensors did not provide them with an optimal experience since they were often inaccurate (the prototype sometimes was working when it shouldn't and did not work when it should), causing the light and the audio not to work as intended. Consequently, the team made the decision to replace the motion sensors to buttons in order to improve the accuracy and stability of the prototype.<br>
 
-The lamp light would work in four different ways:
-1. When no one is phubbing, the light would be (e.g. white)
-2. When partner one is phubbing, the light would be (e.g. blue)
-3. When partner two is phubbing, the light would be (e.g. red)
-4. When both partners are phubbing one another, the light would be (e.g. half red and half blue)<br><br>
-
+The lamp works in four different ways:
+1. When no one is phubbing, the light would be (e.g. white) with no audio.
+2. When partner one is phubbing, the light would be (e.g. blue) with audio.
+3. When partner two is phubbing, the light would be (e.g. red) with audio.
+4. When both partners are phubbing one another, the light would be (e.g. half red and half blue)with audio.<br>
 
 <img src="https://imgur.com/eStUVAc.jpg" alt="drawing" width="400"/><br>
 <img src="https://imgur.com/YhoaJRt.jpg" alt="drawing" width="400"/><br>
