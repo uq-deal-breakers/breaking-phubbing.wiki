@@ -17,20 +17,20 @@ Concept: To address this issue, our idea is to build a lamp that is connected to
 
 Aurelie Teyssier: 
 * Created the low fidelity prototype
-* Contributed to the WIKI page
+* Contributed to the WIKI page, proofreader
 * Designed a logo for the concept
 * Built the interfaces of the high fidelity prototype using HTML/CSS/JavaScript (i.e. the app connected to the lamp)
 * Created the poster for the exhibit<br>
 
 Jerome Yee: 
-* Contributed to the WIKI page 
+* Contributed to the WIKI page, main contributor
 * Contributed to the medium fidelity prototype built with Adobe XD
 * Presented our progress during the week 10 pitch<br>
 
 Sajjad Brohi: 
 * Presented our progress during the week 8 pitch
 * Contributed to the medium fidelity prototype built with Adobe XD
-* Created a storyboard for the video, wrote the script, and editing the video<br>
+* Created a storyboard for the video, wrote the script, and edited the video<br>
 
 Sindre Gulbrandsen: 
 * Presented our progress during the week 8 pitch
