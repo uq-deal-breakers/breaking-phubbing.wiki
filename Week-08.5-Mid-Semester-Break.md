@@ -2,6 +2,7 @@ With the project going ahead we took the opportunity to meet on Friday during th
 
 <img src="https://imgur.com/wZ7KR8Y.jpg" alt="meeting" width="400"/>
 
+
 For the medium fidelity prototype we have two different components, the physical hardware, a lamp with a colour changing lightbulb that will represent a subtle reminder that you are phubbing (see images below) and the software prototype that will be created in Adobe XD.
 
 We discussed how to evaluate the different prototypes. The hardware will be installed and tested in a users home and controlled manually with an app that belongs to the lightbulb. This will be done by the partner being phubbed and the goal of this evaluation is to collect some data on the emotional effect and reaction of the light as a concept to make the partner aware that they are phubbing. In the final product this would be integrated into our own software. The medium fidelity prototype software will be user tested to uncover any problem-points in the interface and get user feedback.
