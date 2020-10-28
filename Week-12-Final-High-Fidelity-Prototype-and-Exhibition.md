@@ -14,5 +14,5 @@ The lamp works in four different ways:
 <img src="https://imgur.com/sxboveu.jpg" alt="drawing" width="400"/><br>
 
 # Final Project Meeting
-The team had a final project meeting on Wednesday, 28 October before the exhibit to ensure that all requirements are met and the different roles of each team member for the exhibit.<br><br>
+The team had a final project meeting on Wednesday, 28 October before the exhibit to ensure that all requirements are met and each team member know their roles for the exhibit.<br><br>
 <img src="https://imgur.com/MbPx0Fk.jpg" alt="drawing" width="400"/><br>
