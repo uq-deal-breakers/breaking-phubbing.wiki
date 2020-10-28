@@ -4,7 +4,7 @@
 * ### Kickstarter Style Video
 
 * ### Link to the prototype
-
+[https://uq-deal-breakers.github.io/breaking-phubbing/](https://uq-deal-breakers.github.io/breaking-phubbing/)
 
 * ### Summary<br>
 
