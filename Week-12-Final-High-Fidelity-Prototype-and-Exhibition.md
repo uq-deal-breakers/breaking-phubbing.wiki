@@ -14,5 +14,5 @@ The lamp works in four different ways:
 <img src="https://imgur.com/sxboveu.jpg" alt="drawing" width="400"/><br>
 
 # Final Project Meeting
-The team had a final project meeting on Wednesday, 28th of October before the exhibit to ensure that all requirements are met and each team member knows their role for the exhibit.<br><br>
+The team had a final project meeting on Wednesday, 28th of October before the exhibit with the agenda of ensuring all requirements are met and each member of the team is familiar with their role for the exhibit. Sajjad and Aurelie would be focused on delivering the pitch while Sindre and Jerome would be focused on the demonstration of the prototype. <br><br>
 <img src="https://imgur.com/MbPx0Fk.jpg" alt="drawing" width="400"/><br>
