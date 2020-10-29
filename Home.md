@@ -2,6 +2,7 @@
 <img src="https://imgur.com/09kmhAy.jpg" alt="poster">
 
 * ### Kickstarter Style Video
+https://youtu.be/-Krk2f0TbwQ
 
 * ### Link to the prototype (designed for mobile)
 [https://uq-deal-breakers.github.io/breaking-phubbing/](https://uq-deal-breakers.github.io/breaking-phubbing/)
