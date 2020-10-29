@@ -14,5 +14,5 @@ The lamp works in four different ways:
 <img src="https://imgur.com/sxboveu.jpg" alt="drawing" width="400"/><br>
 
 # Final Project Meeting
-The team had a final project meeting on Wednesday, 28th of October before the exhibit with the agenda of ensuring all requirements are met and each member of the team is familiar with their role for the exhibit. Sajjad and Aurelie would be focused on delivering the pitch while Sindre and Jerome would be focused on the demonstration of the prototype. <br><br>
+The team had a final project meeting on Wednesday, 28th of October before the exhibit with the agenda of ensuring all requirements are met and each member of the team is familiar with their role for the exhibit. Sajjad and Aurelie would be focused on delivering the pitch while Sindre and Jerome would be focused on the demonstration of the prototype. The pitch was rehearsed to couples to get feedback on our concept and our prototype. Overall, they understood the problem of phubbing better and how our solution would foster stronger bonds in their relationship. Ultimately, the team hopes that the solution would be a valuable gateway to it being built as a product that helps to understand these social and mobile issues in broader context. <br><br>
 <img src="https://imgur.com/MbPx0Fk.jpg" alt="drawing" width="400"/><br>
